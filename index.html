@@ -1,0 +1,681 @@
+{\rtf1\ansi\ansicpg936\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="zh-CN">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>\uc0\u34013 \u33464 \u20892 \u22330  \'b7 \u40065 \u21335 \u34013 \u33683 \u23567 \u38215 </title>\
+    <style>\
+        * \{\
+            margin: 0;\
+            padding: 0;\
+            box-sizing: border-box;\
+        \}\
+        \
+        body \{\
+            font-family: 'Segoe UI', '\uc0\u24494 \u36719 \u38597 \u40657 ', system-ui, sans-serif;\
+            line-height: 1.6;\
+            color: #2c3e50;\
+            background-color: #fafbfc;\
+        \}\
+        \
+        .container \{\
+            max-width: 1200px;\
+            margin: 0 auto;\
+            padding: 0 24px;\
+        \}\
+        \
+        /* \uc0\u22836 \u37096  */\
+        .header \{\
+            background: linear-gradient(135deg, #1e3c2c 0%, #2a5a3a 100%);\
+            color: white;\
+            padding: 60px 0 40px;\
+            text-align: center;\
+        \}\
+        \
+        .farm-name \{\
+            font-size: 3.2rem;\
+            font-weight: 300;\
+            letter-spacing: 2px;\
+            margin-bottom: 10px;\
+        \}\
+        \
+        .farm-name span \{\
+            font-weight: 600;\
+            color: #ffd966;\
+        \}\
+        \
+        .subtitle \{\
+            font-size: 1.2rem;\
+            opacity: 0.9;\
+            max-width: 700px;\
+            margin: 20px auto 0;\
+            border-top: 1px solid rgba(255,255,255,0.2);\
+            padding-top: 20px;\
+        \}\
+        \
+        /* \uc0\u23548 \u33322  */\
+        .nav \{\
+            background: white;\
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\
+            position: sticky;\
+            top: 0;\
+            z-index: 10;\
+        \}\
+        \
+        .nav ul \{\
+            display: flex;\
+            justify-content: center;\
+            list-style: none;\
+            gap: 40px;\
+            padding: 16px 0;\
+        \}\
+        \
+        .nav a \{\
+            text-decoration: none;\
+            color: #2c3e50;\
+            font-weight: 500;\
+            font-size: 1.1rem;\
+            transition: color 0.2s;\
+        \}\
+        \
+        .nav a:hover \{\
+            color: #2a5a3a;\
+        \}\
+        \
+        /* \uc0\u21508 \u21306 \u22359 \u36890 \u29992  */\
+        .section \{\
+            padding: 70px 0;\
+            border-bottom: 1px solid #eaeef2;\
+        \}\
+        \
+        .section:last-child \{\
+            border-bottom: none;\
+        \}\
+        \
+        .section-title \{\
+            font-size: 2.2rem;\
+            font-weight: 300;\
+            text-align: center;\
+            margin-bottom: 50px;\
+            color: #1e3c2c;\
+        \}\
+        \
+        .section-title strong \{\
+            font-weight: 600;\
+        \}\
+        \
+        .section-title::after \{\
+            content: '';\
+            display: block;\
+            width: 60px;\
+            height: 2px;\
+            background: #ffd966;\
+            margin: 16px auto 0;\
+        \}\
+        \
+        /* \uc0\u20851 \u20110 \u25105 \u20204  - \u25945 \u24072 \u25925 \u20107  */\
+        .story-grid \{\
+            display: flex;\
+            gap: 50px;\
+            align-items: center;\
+        \}\
+        \
+        .story-text \{\
+            flex: 1.2;\
+            font-size: 1.1rem;\
+        \}\
+        \
+        .story-text p \{\
+            margin-bottom: 20px;\
+        \}\
+        \
+        .story-highlight \{\
+            background: #f0f7f0;\
+            padding: 20px 25px;\
+            border-left: 4px solid #2a5a3a;\
+            border-radius: 0 8px 8px 0;\
+            margin: 30px 0;\
+        \}\
+        \
+        .story-stats \{\
+            flex: 0.8;\
+            background: white;\
+            padding: 30px;\
+            border-radius: 16px;\
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);\
+            text-align: center;\
+        \}\
+        \
+        .stat-number \{\
+            font-size: 3rem;\
+            font-weight: 700;\
+            color: #2a5a3a;\
+            line-height: 1;\
+        \}\
+        \
+        .stat-label \{\
+            font-size: 0.95rem;\
+            color: #5f6b7a;\
+            margin: 8px 0 25px;\
+        \}\
+        \
+        /* \uc0\u21697 \u31181 \u21345 \u29255  */\
+        .varieties-grid \{\
+            display: grid;\
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\
+            gap: 30px;\
+            margin-top: 20px;\
+        \}\
+        \
+        .variety-card \{\
+            background: white;\
+            border-radius: 16px;\
+            overflow: hidden;\
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);\
+            transition: transform 0.2s;\
+            border: 1px solid #edf2f7;\
+        \}\
+        \
+        .variety-card:hover \{\
+            transform: translateY(-5px);\
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);\
+        \}\
+        \
+        .card-header \{\
+            background: #1e3c2c;\
+            color: white;\
+            padding: 15px 20px;\
+        \}\
+        \
+        .card-header h3 \{\
+            font-size: 1.5rem;\
+            font-weight: 500;\
+        \}\
+        \
+        .card-header .sub \{\
+            font-size: 0.9rem;\
+            opacity: 0.8;\
+        \}\
+        \
+        .card-body \{\
+            padding: 25px 20px;\
+        \}\
+        \
+        .card-body p \{\
+            margin-bottom: 12px;\
+            display: flex;\
+            align-items: center;\
+            gap: 10px;\
+        \}\
+        \
+        .emoji-badge \{\
+            font-size: 1.3rem;\
+            min-width: 30px;\
+        \}\
+        \
+        .tag \{\
+            display: inline-block;\
+            background: #ffd966;\
+            color: #1e3c2c;\
+            padding: 5px 12px;\
+            border-radius: 30px;\
+            font-size: 0.85rem;\
+            font-weight: 600;\
+            margin-top: 10px;\
+        \}\
+        \
+        .l25-card .card-header \{\
+            background: #402e1c;\
+            background: linear-gradient(145deg, #402e1c, #2a5a3a);\
+        \}\
+        \
+        /* \uc0\u35268 \u26684 \u23545 \u27604  */\
+        .size-demo \{\
+            display: flex;\
+            justify-content: center;\
+            align-items: center;\
+            gap: 40px;\
+            flex-wrap: wrap;\
+            margin: 40px 0;\
+        \}\
+        \
+        .size-item \{\
+            text-align: center;\
+        \}\
+        \
+        .coin \{\
+            width: 20px;\
+            height: 20px;\
+            background: #b0b7c0;\
+            border-radius: 50%;\
+            margin: 0 auto 10px;\
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);\
+        \}\
+        \
+        .berry \{\
+            width: 30px;\
+            height: 30px;\
+            background: #2a5a3a;\
+            border-radius: 50%;\
+            margin: 0 auto 10px;\
+            background: radial-gradient(circle at 30% 30%, #5a4a3a, #1e3c2c);\
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);\
+        \}\
+        \
+        .berry-lg \{\
+            width: 40px;\
+            height: 40px;\
+            background: #2a5a3a;\
+            border-radius: 50%;\
+            margin: 0 auto 10px;\
+            background: radial-gradient(circle at 30% 30%, #6b5a4a, #2a5a3a);\
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);\
+        \}\
+        \
+        /* \uc0\u21457 \u36135 \u20449 \u24687  */\
+        .shipping-grid \{\
+            display: grid;\
+            grid-template-columns: repeat(3, 1fr);\
+            gap: 30px;\
+            text-align: center;\
+        \}\
+        \
+        .shipping-item \{\
+            background: white;\
+            padding: 30px 20px;\
+            border-radius: 16px;\
+            box-shadow: 0 5px 20px rgba(0,0,0,0.02);\
+        \}\
+        \
+        .shipping-icon \{\
+            font-size: 2.5rem;\
+            margin-bottom: 15px;\
+        \}\
+        \
+        /* \uc0\u36141 \u20080 \u21306 \u22495  */\
+        .contact-box \{\
+            background: #1e3c2c;\
+            color: white;\
+            border-radius: 24px;\
+            padding: 50px 40px;\
+            text-align: center;\
+            margin-top: 30px;\
+        \}\
+        \
+        .contact-box h3 \{\
+            font-size: 2rem;\
+            font-weight: 300;\
+            margin-bottom: 15px;\
+        \}\
+        \
+        .phone-number \{\
+            font-size: 2.8rem;\
+            font-weight: 700;\
+            letter-spacing: 2px;\
+            color: #ffd966;\
+            margin: 20px 0 10px;\
+        \}\
+        \
+        .wechat-note \{\
+            font-size: 1.2rem;\
+            margin: 20px 0;\
+            opacity: 0.9;\
+        \}\
+        \
+        .qr-placeholder \{\
+            width: 150px;\
+            height: 150px;\
+            background: white;\
+            margin: 30px auto;\
+            border-radius: 16px;\
+            display: flex;\
+            align-items: center;\
+            justify-content: center;\
+            color: #1e3c2c;\
+            font-size: 0.9rem;\
+            padding: 10px;\
+        \}\
+        \
+        .button \{\
+            display: inline-block;\
+            background: #ffd966;\
+            color: #1e3c2c;\
+            padding: 16px 40px;\
+            border-radius: 50px;\
+            text-decoration: none;\
+            font-weight: 600;\
+            font-size: 1.2rem;\
+            transition: background 0.2s;\
+            margin-top: 20px;\
+            border: none;\
+            cursor: pointer;\
+        \}\
+        \
+        .button:hover \{\
+            background: #f5c542;\
+        \}\
+        \
+        /* \uc0\u24213 \u37096  */\
+        .footer \{\
+            background: #0f2a1c;\
+            color: rgba(255,255,255,0.7);\
+            padding: 40px 0;\
+            text-align: center;\
+            font-size: 0.95rem;\
+        \}\
+        \
+        .footer a \{\
+            color: #ffd966;\
+            text-decoration: none;\
+        \}\
+        \
+        .footer .copyright \{\
+            margin-top: 20px;\
+            font-size: 0.85rem;\
+            opacity: 0.5;\
+        \}\
+        \
+        /* \uc0\u21709 \u24212 \u24335  */\
+        @media (max-width: 768px) \{\
+            .farm-name \{\
+                font-size: 2.5rem;\
+            \}\
+            \
+            .nav ul \{\
+                gap: 20px;\
+                flex-wrap: wrap;\
+            \}\
+            \
+            .story-grid \{\
+                flex-direction: column;\
+            \}\
+            \
+            .shipping-grid \{\
+                grid-template-columns: 1fr;\
+            \}\
+            \
+            .phone-number \{\
+                font-size: 2rem;\
+                word-break: break-all;\
+            \}\
+            \
+            .section \{\
+                padding: 40px 0;\
+            \}\
+        \}\
+    </style>\
+</head>\
+<body>\
+    <header class="header">\
+        <div class="container">\
+            <h1 class="farm-name"><span>\uc0\u34013 </span>\u33464 \u20892 \u22330 </h1>\
+            <div class="subtitle">\uc0\u23665 \u19996 \'b7\u20020 \u27821 \'b7\u22823 \u20852 \u38215  \'b7 \u40065 \u21335 \u34013 \u33683 \u26680 \u24515 \u20135 \u21306 </div>\
+        </div>\
+    </header>\
+    \
+    <nav class="nav">\
+        <div class="container">\
+            <ul>\
+                <li><a href="#story">\uc0\u25925 \u20107 </a></li>\
+                <li><a href="#varieties">\uc0\u21697 \u31181 </a></li>\
+                <li><a href="#shipping">\uc0\u21457 \u36135 </a></li>\
+                <li><a href="#contact">\uc0\u36141 \u20080 </a></li>\
+            </ul>\
+        </div>\
+    </nav>\
+    \
+    <main>\
+        <!-- \uc0\u25925 \u20107 \u21306 \u22359  -->\
+        <section id="story" class="section">\
+            <div class="container">\
+                <h2 class="section-title"><strong>\uc0\u30475 \u26842 \u20154 </strong> \u30340 \u25925 \u20107 </h2>\
+                \
+                <div class="story-grid">\
+                    <div class="story-text">\
+                        <p>\uc0\u29238 \u20146 \u26159 \u36864 \u20241 \u25945 \u24072 \u65292 \u25945 \u20102 \u22235 \u21313 \u22810 \u24180 \u20070 \u12290 \u20174 \u26449 \u37324 \u30340 \u35821 \u25991 \u12289 \u25968 \u23398 \u12289 \u32654 \u26415 \u65292 \u21040 \u21518 \u26469 \u30340 \u25968 \u23398 \u35838 \u65292 \u31881 \u31508 \u28784 \u39128 \u20102 \u19977 \u21313 \u22810 \u24180 \u12290 </p>\
+                        <p>\uc0\u20845 \u24180 \u21069 \u65292 \u20182 \u25918 \u19979 \u31881 \u31508 \u65292 \u22238 \u21040 \u22823 \u20852 \u38215 \u30340 \u22303 \u22320 \u19978 \u65292 \u24320 \u22987 \u20365 \u24324 \u34013 \u33683 \u12290 </p>\
+                        \
+                        <div class="story-highlight">\
+                            <p>\uc0\u9998  \'93\u36864 \u20241 \u21518 \u31181 \u34013 \u33683 \u65292 \u23601 \u20687 \u22312 \u40657 \u26495 \u19978 \u20889 \u23383 \'97\'97\u19968 \u31508 \u19968 \u21010 \u65292 \u37117 \u24471 \u23545 \u24471 \u36215 \u31449 \u22312 \u19979 \u38754 \u30475 \u30340 \u20154 \u12290 \'94 </p>\
+                        </div>\
+                        \
+                        <p>\uc0\u25105 \u23478 \u21482 \u26377 \u20061 \u20137 \u22823 \u26842 \u65292 \u20294 \u25105 \u20204 \u22823 \u20852 \u38215 \u65292 \u26377 <span style="font-weight:600; color:#2a5a3a;">2.3\u19975 \u20137 \u34013 \u33683 </span>\u65292 \u26159 \u40065 \u21335 \u22320 \u21306 \u26368 \u22823 \u30340 \u34013 \u33683 \u29983 \u20135 \u22522 \u22320 \u12290 \'93\u30000 \u22253 \u22823 \u20852 \'b7\u34013 \u33683 \u23567 \u38215 \'94\u30340 \u21517 \u22836 \u65292 \u26159 \u20065 \u20146 \u20204 \u19968 \u26869 \u19968 \u26869 \u31181 \u20986 \u26469 \u30340 \u12290 </p>\
+                        \
+                        <p style="margin-top:25px;"><strong>\uc0\u31181 \u30340 \u19981 \u22810 \u65292 \u19968 \u24180 \u19968 \u19975 \u26020 \u19978 \u19979 \u12290 \u20294 \u27599 \u19968 \u39063 \u65292 \u37117 \u23545 \u24471 \u36215 \u22303 \u22320 \u65292 \u20063 \u23545 \u24471 \u36215 \u20449 \u20219 \u12290 </strong></p>\
+                    </div>\
+                    \
+                    <div class="story-stats">\
+                        <div class="stat-number">40+</div>\
+                        <div class="stat-label">\uc0\u24180 \u25945 \u20070 \u29983 \u28079 </div>\
+                        \
+                        <div class="stat-number">6</div>\
+                        <div class="stat-label">\uc0\u24180 \u34013 \u33683 \u31181 \u26893 </div>\
+                        \
+                        <div class="stat-number">9</div>\
+                        <div class="stat-label">\uc0\u20137 \u33258 \u23478 \u22823 \u26842 </div>\
+                        \
+                        <div class="stat-number">2.3\uc0\u19975 </div>\
+                        <div class="stat-label">\uc0\u20137 \u22823 \u20852 \u34013 \u33683 </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </section>\
+        \
+        <!-- \uc0\u21697 \u31181 \u21306 \u22359  -->\
+        <section id="varieties" class="section">\
+            <div class="container">\
+                <h2 class="section-title"><strong>\uc0\u24403 \u23478 \u21697 \u31181 </strong> \'b7 L25\u39046 \u34900 </h2>\
+                \
+                <div class="varieties-grid">\
+                    <!-- L25 \uc0\u21345 \u29255  -->\
+                    <div class="variety-card l25-card">\
+                        <div class="card-header">\
+                            <h3>L25 <span style="font-size:0.9rem;">(\uc0\u33457 \u39321 \u34013 \u33683 )</span></h3>\
+                            <div class="sub">\uc0\u19994 \u20869 \u20844 \u35748 \'b7\u21475 \u24863 \u22825 \u33457 \u26495 </div>\
+                        </div>\
+                        <div class="card-body">\
+                            <p><span class="emoji-badge">\uc0\u55357 \u56527 </span> \u26524 \u24452 20mm+\u65288 \u29305 \u22823 \u26524 \u65289 \u65292 \u29305 \u32423 30mm+</p>\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57196 </span> \u30828 \u12289 \u33030 \u12289 \u29980 \u12289 \u39321 \u65292 \u20960 \u20046 \u26080 \u37240 </p>\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57144 </span> \u21518 \u21475 \u24102 \u29420 \u29305 \u33457 \u26524 \u39321 </p>\
+                            <p><span class="emoji-badge">\uc0\u55357 \u56490 </span> \u30828 \u24230 \u26497 \u39640 \u65292 \u32784 \u20648 \u36816 </p>\
+                            <span class="tag">\uc0\u29616 \u36135 \'b7\u21363 \u23558 \u36827 \u20837 \u39640 \u23792 \u26399 </span>\
+                        </div>\
+                    </div>\
+                    \
+                    <!-- \uc0\u20844 \u29237  -->\
+                    <div class="variety-card">\
+                        <div class="card-header">\
+                            <h3>\uc0\u20844 \u29237 </h3>\
+                            <div class="sub">\uc0\u32463 \u20856 \u26089 \u29087 \'b7\u32769 \u29677 \u38271 </div>\
+                        </div>\
+                        <div class="card-body">\
+                            <p><span class="emoji-badge">\uc0\u9878 \u65039 </span> \u37240 \u29980 \u27604 \u24179 \u34913 \u65292 \u32463 \u20856 \u34013 \u33683 \u21619 </p>\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57139 </span> \u26641 \u21183 \u24378 \u20581 \u65292 \u20016 \u20135 \u31283 \u20135 </p>\
+                            <p><span class="emoji-badge">\uc0\u55357 \u56550 </span> \u32784 \u20648 \u36816 </p>\
+                        </div>\
+                    </div>\
+                    \
+                    <!-- \uc0\u32511 \u23453 \u30707  -->\
+                    <div class="variety-card">\
+                        <div class="card-header">\
+                            <h3>\uc0\u32511 \u23453 \u30707 </h3>\
+                            <div class="sub">\uc0\u29980 \u24230 \u25285 \u24403 \'b7\u35838 \u20195 \u34920 </div>\
+                        </div>\
+                        <div class="card-body">\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57199 </span> \u32431 \u29980 \u65292 \u20960 \u20046 \u26080 \u37240 </p>\
+                            <p><span class="emoji-badge">\uc0\u55357 \u56344 </span> \u26524 \u20010 \u22823 \u65292 \u26262 \u26842 \u34920 \u29616 \u26497 \u20339 </p>\
+                            <p><span class="emoji-badge">\uc0\u55357 \u56487 </span> \u27713 \u27700 \u36275 \u65292 \u21475 \u24863 \u33030 </p>\
+                        </div>\
+                    </div>\
+                    \
+                    <!-- \uc0\u33713 \u20811 \u35199  -->\
+                    <div class="variety-card">\
+                        <div class="card-header">\
+                            <h3>\uc0\u33713 \u20811 \u35199 </h3>\
+                            <div class="sub">\uc0\u28165 \u38597 \u39321 \'b7\u25991 \u33402 \u22996 \u21592 </div>\
+                        </div>\
+                        <div class="card-body">\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57163 </span> \u29420 \u29305 \u28165 \u39321 \u65288 \u26577 \u27224 /\u33457 \u39321 \u65289 </p>\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57256 </span> \u22825 \u34013 \u33394 \u65292 \u39068 \u20540 \u39640 </p>\
+                            <p><span class="emoji-badge">\uc0\u55357 \u56517 </span> \u20013 \u26202 \u29087 \u65292 \u25346 \u26524 \u38271 </p>\
+                        </div>\
+                    </div>\
+                    \
+                    <!-- \uc0\u21338 \u29289  -->\
+                    <div class="variety-card">\
+                        <div class="card-header">\
+                            <h3>\uc0\u21338 \u29289 </h3>\
+                            <div class="sub">\uc0\u20840 \u33021 \u21171 \u27169 \'b7\u21171 \u21160 \u22996 \u21592 </div>\
+                        </div>\
+                        <div class="card-body">\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57101 </span> \u20840 \u29699 \u31181 \u26893 \u26368 \u24191 \u21697 \u31181 </p>\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57213 \u65039 </span> \u40092 \u39135 \u21152 \u24037 \u20004 \u30456 \u23452 </p>\
+                            <p><span class="emoji-badge">\uc0\u55357 \u56490 </span> \u25239 \u23506 \u25239 \u26097 \u65292 \u31649 \u29702 \u30465 \u24515 </p>\
+                        </div>\
+                    </div>\
+                    \
+                    <!-- \uc0\u20113 \u38592  -->\
+                    <div class="variety-card">\
+                        <div class="card-header">\
+                            <h3>\uc0\u20113 \u38592 </h3>\
+                            <div class="sub">\uc0\u27963 \u27900 \u23567 \u32452 \u38271 </div>\
+                        </div>\
+                        <div class="card-body">\
+                            <p><span class="emoji-badge">\uc0\u55357 \u56358 </span> \u33258 \u33457 \u25480 \u31881 \u22352 \u26524 \u29575 \u39640 </p>\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57137 </span> \u36866 \u24212 \u24615 \u24191 \u65292 \u20016 \u20135 </p>\
+                            <p><span class="emoji-badge">\uc0\u9878 \u65039 </span> \u39118 \u21619 \u22343 \u34913 </p>\
+                        </div>\
+                    </div>\
+                    \
+                    <!-- F6 -->\
+                    <div class="variety-card">\
+                        <div class="card-header">\
+                            <h3>F6</h3>\
+                            <div class="sub">L25\uc0\u20146 \u20804 \u24351 </div>\
+                        </div>\
+                        <div class="card-body">\
+                            <p><span class="emoji-badge">\uc0\u55356 \u57159 </span> \u26524 \u22823 \u30828 \u33030 \u65292 \u26524 \u31881 \u21402 </p>\
+                            <p><span class="emoji-badge">\uc0\u10024 </span> \u39118 \u21619 \u26356 \u27987 \u37057 \u22797 \u26434 </p>\
+                            <p><span class="emoji-badge">\uc0\u9203 </span> \u21387 \u36724 \u21697 \u31181 </p>\
+                        </div>\
+                    </div>\
+                </div>\
+                \
+                <!-- \uc0\u22823 \u23567 \u23545 \u27604  -->\
+                <div style="margin-top:60px; background: #f0f7f0; border-radius: 40px; padding: 30px;">\
+                    <h3 style="text-align:center; font-weight:400; margin-bottom:30px;">\uc0\u55356 \u57159  \u27604 \u30828 \u24065 \u36824 \u22823 \u30340 \u34013 \u33683 </h3>\
+                    <div class="size-demo">\
+                        <div class="size-item">\
+                            <div class="coin"></div>\
+                            <div>\uc0\u19968 \u20803 \u30828 \u24065 <br><span style="font-size:0.9rem;">20mm</span></div>\
+                        </div>\
+                        <div class="size-item">\
+                            <div class="berry"></div>\
+                            <div>L25 \uc0\u26222 \u36941 \u26524 <br><span style="font-size:0.9rem;">20-25mm</span></div>\
+                        </div>\
+                        <div class="size-item">\
+                            <div class="berry-lg"></div>\
+                            <div>L25 \uc0\u29305 \u32423 \u26524 <br><span style="font-size:0.9rem;">30mm+</span></div>\
+                        </div>\
+                    </div>\
+                    <p style="text-align:center; margin-top:20px;">\uc0\u55357 \u56568  \u27599 \u19968 \u39063 \u37117 \u26159 \u26641 \u19978 \u29087 \u65292 \u29616 \u25688 \u29616 \u21457 </p>\
+                </div>\
+            </div>\
+        </section>\
+        \
+        <!-- \uc0\u21457 \u36135 \u19982 \u21806 \u21518  -->\
+        <section id="shipping" class="section">\
+            <div class="container">\
+                <h2 class="section-title"><strong>\uc0\u21457 \u36135 </strong> \u19982  <strong>\u21806 \u21518 </strong></h2>\
+                \
+                <div class="shipping-grid">\
+                    <div class="shipping-item">\
+                        <div class="shipping-icon">\uc0\u55357 \u56550 </div>\
+                        <h3>\uc0\u20140 \u19996 /\u39034 \u20016 \u20919 \u38142 </h3>\
+                        <p>\uc0\u27873 \u27819 \u31665 +\u20445 \u28201 \u34955 +\u23567 \u30418 \u20998 \u35013 +\u26825 \u22443 \u21621 \u25252 </p>\
+                        <p style="margin-top:10px; color:#2a5a3a;">\uc0\u22269 \u20869 \u38750 \u20559 \u36828 \u22320 \u21306 \u22343 \u21487 \u21457 \u36135 </p>\
+                    </div>\
+                    \
+                    <div class="shipping-item">\
+                        <div class="shipping-icon">\uc0\u55358 \u56605 </div>\
+                        <h3>\uc0\u26080 \u24551 \u21806 \u21518 </h3>\
+                        <p>\uc0\u22914 \u26377 \u30772 \u25439 <br>\u25110 \u35273 \u24471 \u21475 \u24863 \u27604 \u24066 \u22330 \u19978 \u30340 \u24046 </p>\
+                        <p style="font-weight:600; color:#2a5a3a; margin-top:10px;">\uc0\u26080 \u26465 \u20214 \u36864 \u27454 </p>\
+                    </div>\
+                    \
+                    <div class="shipping-item">\
+                        <div class="shipping-icon">\uc0\u10052 \u65039 </div>\
+                        <h3>\uc0\u23384 \u20648 \u24314 \u35758 </h3>\
+                        <p>\uc0\u20919 \u34255 2-6\u8451  \'b7 10\u22825 \u20869 \u21507 \u23436 </p>\
+                        <p>\uc0\u21487 \u20919 \u20923  \'b7 \u30452 \u25509 \u21507 \u20687 \u20912 \u28103 \u28107 </p>\
+                        <p style="font-size:0.9rem; margin-top:10px;">\uc0\u65288 \u19981 \u35201 \u35299 \u20923 \u65281 \u65289 </p>\
+                    </div>\
+                </div>\
+                \
+                <div style="background: #f0f7f0; border-radius: 20px; padding: 30px; margin-top: 40px;">\
+                    <h3 style="margin-bottom:15px;">\uc0\u55356 \u57137  \u20851 \u20110 \u21697 \u36136 \u65292 \u22810 \u35828 \u20004 \u21477 </h3>\
+                    <ul style="list-style: none;">\
+                        <li style="margin-bottom:10px;">\uc0\u10003  \u26080 \u29980 \u34588 \u32032 \u12289 \u26080 \u33192 \u22823 \u32032 \u12289 \u26080 \u20652 \u29087 \u21058 \u12289 \u26080 \u20445 \u40092 \u21058 </li>\
+                        <li style="margin-bottom:10px;">\uc0\u10003  \u34588 \u34562 \u25480 \u31881 \u65292 \u20026 \u34588 \u34562 \u23433 \u20840 \u20960 \u20046 \u19981 \u29992 \u20892 \u33647 </li>\
+                        <li style="margin-bottom:10px;">\uc0\u10003  \u29238 \u20146 \u20146 \u21046 \u27688 \u22522 \u37240 \u32933 \u65306 \u22823 \u35910 +\u40092 \u27827 \u40060 +\u32418 \u31958 \u21457 \u37237 </li>\
+                        <li>\uc0\u10003  \u23665 \u19996 \u20154 \u39592 \u23376 \u37324 \u30340 \u31181 \u26893 \u22522 \u22240 \u65292 \u21644 \u23545 \u22303 \u22320 \u30340 \u28909 \u29233 </li>\
+                    </ul>\
+                </div>\
+            </div>\
+        </section>\
+        \
+        <!-- \uc0\u36141 \u20080 \u21306 \u22495  -->\
+        <section id="contact" class="section">\
+            <div class="container">\
+                <div class="contact-box">\
+                    <h3>\uc0\u55358 \u56785 \u8205 \u55356 \u57150  \u29616 \u22312 \u23601 \u33021 \u23581 \u21040  L25</h3>\
+                    <p style="font-size:1.2rem; opacity:0.9; margin-bottom:10px;">\uc0\u27599 \u22825 \u32422 200\u26020 + \'b7 \u29616 \u25688 \u29616 \u21457 </p>\
+                    \
+                    <div class="phone-number">15562190138</div>\
+                    <p class="wechat-note">\uc0\u55357 \u56561  \u30005 \u35805  / \u24494 \u20449  \u21516 \u21495 </p>\
+                    \
+                    <div style="max-width:500px; margin:30px auto;">\
+                        <p style="border-top:1px solid rgba(255,255,255,0.2); padding-top:25px;">\
+                            \uc0\u9878 \u65039  \u20215 \u26684 \u38543 \u24066 \u22330 \u27874 \u21160 \u65292 \u24314 \u35758 \u25552 \u21069 \u32852 \u31995 \u30830 \u35748 \u24403 \u26085 \u26524 \u20215 <br>\
+                            <span style="font-size:0.95rem;">140\uc0\u20803 /\u31665 \u65288 2\u26020 \u65292 8\u30418 \'d7125g\u65289 \u20379 \u21442 \u32771 </span>\
+                        </p>\
+                    </div>\
+                    \
+                    <div class="qr-placeholder">\
+                        \uc0\u55357 \u56561  \u24494 \u20449 \u20108 \u32500 \u30721 <br>\u65288 \u27492 \u22788 \u21487 \u31896 \u36148 \u65289 \
+                    </div>\
+                    \
+                    <p style="margin-top:25px; font-size:0.95rem;">\
+                        \uc0\u55357 \u57042  \u28120 \u23453 /\u20140 \u19996 \u24215 \u38138 \u31609 \u22791 \u20013 \u65292 \u30446 \u21069 \u35831 \u36890 \u36807 \u24494 \u20449 \u36141 \u20080 \
+                    </p>\
+                    \
+                    <a href="tel:15562190138" class="button">\uc0\u55357 \u56542  \u31435 \u21363 \u33268 \u30005 \u21672 \u35810 </a>\
+                </div>\
+                \
+                <div style="text-align:center; margin-top:30px; color:#5f6b7a;">\
+                    <p>\uc0\u55357 \u56525  \u22320 \u22336 \u65306 \u23665 \u19996 \u30465 \u20020 \u27821 \u21439 \u22823 \u20852 \u38215  \'b7 \u34013 \u33464 \u20892 \u22330 </p>\
+                    <p style="margin-top:10px;">\uc0\u27426 \u36814 \u26469 \u26842 \u37324 \u22352 \u22352 \u65292 \u30475 \u26524 \u12289 \u23581 \u26524 \u12289 \u35848 \u21512 \u20316 \u12290 \u22320 \u37324 \u35265 \u12290 </p>\
+                </div>\
+            </div>\
+        </section>\
+    </main>\
+    \
+    <footer class="footer">\
+        <div class="container">\
+            <p>\uc0\u34013 \u33464 \u20892 \u22330  \'b7 \u30475 \u26842 \u20154 </p>\
+            <p>\uc0\u55357 \u56542  15562190138</p>\
+            <p>\uc0\u55357 \u56650 \u65039  \u23665 \u19996 \'b7\u20020 \u27821 \'b7\u22823 \u20852 \u38215  \'b7 \u40065 \u21335 \u34013 \u33683 \u26680 \u24515 \u20135 \u21306 </p>\
+            <div class="copyright">\
+                \'a9 2026 \uc0\u34013 \u33464 \u20892 \u22330  \'b7 \u20445 \u30041 \u29992 \u24515 \u31181 \u34013 \u33683 \u30340 \u26435 \u21033 \
+            </div>\
+        </div>\
+    </footer>\
+</body>\
+</html>}
